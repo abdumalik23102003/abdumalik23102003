@@ -2,19 +2,19 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1f7a5a&height=180&section=header&text=Abdumalik&fontSize=48&fontColor=ffffff&animation=fadeIn" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=1F7A5A&center=true&vCenter=true&width=460&lines=Web+developer;I+build+small+useful+tools;From+Uzbekistan+%F0%9F%87%BA%F0%9F%87%BF" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=1F7A5A&center=true&vCenter=true&width=460&lines=Web+developer;I+build+useful+tools;From+Uzbekistan+%F0%9F%87%BA%F0%9F%87%BF" alt="typing" />
 
 </div>
 
 ## 👋 Salom! / Hi!
 
-**UZ:** Men veb-dasturchiman. Oddiy va foydali loyihalar yarataman.
-**EN:** I'm a web developer who likes building simple, useful projects.
+**UZ:** Men veb-dasturchiman. Foydali loyihalar yarataman.
+**EN:** I'm a web developer who likes building useful projects.
 
 ## 🛠 Texnologiyalar / Tech
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,githubactions" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,githubactions" alt="skills" />
 </p>
 
 ## 🚀 Loyiha / Featured project
